@@ -48,8 +48,17 @@ Construcción de un dashboard en Power BI para presentar indicadores y facilitar
 
 El proyecto incluye un informe interactivo con dos páginas principales:
 
-- **Overview Ejecutivo:** resumen visual de indicadores y tendencias.
-- **Detalle:** visualizaciones y tablas para explorar la información con mayor profundidad.
+### Overview Ejecutivo
+
+Vista general de los principales indicadores y tendencias del servicio.
+
+![Overview Ejecutivo](./overview-ejecutivo.png)
+
+### Detalle
+
+Visualizaciones y tablas para explorar la información con mayor profundidad.
+
+![Detalle del Dashboard](./detalle-dashboard.png)
 
 El archivo editable se encuentra disponible aquí: [proyecto_final.pbix](./proyecto_final.pbix).
 
