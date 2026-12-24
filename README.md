@@ -1,6 +1,9 @@
 
 # RappiPlus | Proyecto Final de Análisis de Datos
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ## Descripción del proyecto
 
 Este proyecto corresponde a mi trabajo final del bootcamp de **Data Analyst en TripleTen**. Su propósito fue integrar diferentes herramientas y técnicas de análisis de datos para estudiar el desempeño de un servicio de suscripción y generar información útil para la toma de decisiones de negocio.
