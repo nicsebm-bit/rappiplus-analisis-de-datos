@@ -1,75 +1,63 @@
-RappiPlus | Proyecto Final de Análisis de Datos
 
-Descripción del proyecto
+# RappiPlus | Proyecto Final de Análisis de Datos
 
-Este proyecto corresponde a mi trabajo final del bootcamp de Data Analyst en TripleTen. Su propósito fue integrar diferentes herramientas y técnicas de análisis de datos para estudiar el desempeño de un servicio de suscripción y generar información útil para la toma de decisiones de negocio.
+## Descripción del proyecto
 
-Objetivos
+Este proyecto corresponde a mi trabajo final del bootcamp de **Data Analyst en TripleTen**. Su propósito fue integrar diferentes herramientas y técnicas de análisis de datos para estudiar el desempeño de un servicio de suscripción y generar información útil para la toma de decisiones de negocio.
 
-Analizar el comportamiento y desempeño del servicio.
+## Objetivos
 
-Evaluar indicadores de ingresos, costos y rentabilidad.
+- Analizar el comportamiento y desempeño del servicio.
+- Evaluar indicadores de ingresos, costos y rentabilidad.
+- Examinar el embudo de conversión de usuarios.
+- Analizar la retención mediante cohortes.
+- Evaluar resultados de experimentos A/B.
+- Comunicar los hallazgos mediante visualizaciones y un dashboard.
 
-Examinar el embudo de conversión de usuarios.
+## Herramientas y tecnologías
 
-Analizar la retención mediante cohortes.
+| Herramienta | Aplicación |
+|---|---|
+| **Python** | Limpieza, transformación y análisis de datos. |
+| **Pandas** | Manipulación y preparación de datasets. |
+| **SQL** | Consultas y análisis de conversión y retención. |
+| **Estadística** | Evaluación de experimentos A/B. |
+| **Power BI** | Construcción de dashboards y visualización de indicadores. |
 
-Evaluar resultados de experimentos A/B.
+## Proceso de análisis
 
-Comunicar los hallazgos mediante visualizaciones y un dashboard.
+### 1. Preparación de datos
+Revisión, limpieza y transformación de diferentes fuentes de información para facilitar su análisis.
 
-Herramientas y tecnologías
+### 2. Análisis de rentabilidad
+Evaluación de ingresos, costos y beneficios para estudiar el desempeño económico del servicio.
 
-Herramienta
+### 3. Análisis de conversión
+Estudio del embudo de conversión para comprender el recorrido de los usuarios e identificar oportunidades de mejora.
 
-Aplicación
+### 4. Análisis de retención
+Análisis de cohortes para estudiar el comportamiento y la permanencia de los usuarios a lo largo del tiempo.
 
-Python
+### 5. Experimentos A/B
+Evaluación estadística de alternativas para comparar resultados y analizar diferencias entre grupos.
 
-Limpieza, transformación y análisis de datos
+### 6. Visualización de datos
+Construcción de un dashboard en Power BI para presentar indicadores y facilitar la interpretación de la información.
 
-Pandas
-
-Manipulación de datasets
-
-SQL
-
-Consultas, conversión y retención
-
-Estadística
-
-Evaluación de experimentos A/B
-
-Power BI
-
-Dashboard y visualización de indicadores
-
-Proceso de análisis
-
-Preparación de datos: revisión, limpieza y transformación de diferentes fuentes de información.
-
-Rentabilidad: análisis de ingresos, costos y beneficios.
-
-Conversión: análisis del embudo para estudiar el recorrido de los usuarios.
-
-Retención: análisis de cohortes para estudiar el comportamiento de los usuarios a lo largo del tiempo.
-
-Experimentos A/B: evaluación estadística de alternativas y resultados.
-
-Visualización: construcción de un dashboard para comunicar información e indicadores.
-
-Dashboard en Power BI
+## Dashboard en Power BI
 
 El proyecto incluye un informe interactivo con dos páginas principales:
 
-Overview Ejecutivo: resumen visual de indicadores y tendencias.
+- **Overview Ejecutivo:** resumen visual de indicadores y tendencias.
+- **Detalle:** visualizaciones y tablas para explorar la información con mayor profundidad.
 
-Detalle: visualizaciones y tablas para explorar la información con mayor profundidad.
+El archivo editable se encuentra disponible aquí: [proyecto_final.pbix](./proyecto_final.pbix).
 
-El archivo editable se encuentra en proyecto_final.pbix.
+## Aprendizajes
 
-Aprendizajes
+Este proyecto me permitió integrar **Python, SQL, estadística y Power BI** en un flujo de análisis de datos. También reforcé mi capacidad para preparar información, investigar preguntas de negocio, interpretar resultados y comunicar hallazgos mediante visualizaciones.
 
-Este proyecto me permitió integrar Python, SQL, estadística y Power BI en un flujo de análisis de datos. También reforcé mi capacidad para preparar información, investigar preguntas de negocio, interpretar resultados y comunicar hallazgos mediante visualizaciones.
+---
 
-Proyecto académico desarrollado como parte del bootcamp Data Analyst de TripleTen.
+**Proyecto académico desarrollado como parte del bootcamp Data Analyst de TripleTen.**
+
