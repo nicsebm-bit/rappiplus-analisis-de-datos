@@ -1,1 +1,6 @@
+# Archivos y entornos locales
 .env
+__pycache__/
+*.pyc
+.venv/
+venv/

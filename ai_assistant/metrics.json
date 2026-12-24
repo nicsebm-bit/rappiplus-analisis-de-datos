@@ -1,0 +1,86 @@
+
+{
+  "project": {
+    "name": "RappiPlus",
+    "description": "Análisis de datos de un negocio de comercio electrónico",
+    "purpose": "Analizar rentabilidad, marketing, conversiones, retención y experimentación A/B"
+  },
+  "data_quality": {
+    "orders_initial_rows": 25100,
+    "duplicate_orders_removed": 100,
+    "orders_clean_rows": 24946,
+    "notes": [
+      "Los resultados corresponden al análisis realizado en el notebook RappiPlus_Analisis.ipynb.",
+      "Los valores monetarios conservan la unidad de la fuente original; no asumir una moneda específica.",
+      "Los conteos del funnel son usuarios únicos por evento y sus porcentajes son ratios entre conteos agregados, no necesariamente recorridos secuenciales de los mismos usuarios."
+    ]
+  },
+  "profitability": {
+    "total_revenue": 51966981.56,
+    "total_product_cost": 43124069.01,
+    "marketing_investment": 2871843.53,
+    "total_profit": 5971069.02,
+    "average_order_value": 2083.18,
+    "average_quantity_per_order": 7.12,
+    "profit_calculation": "Revenue - Product Costs - Marketing Investment",
+    "top_selling_product": {
+      "name": "Laptop-Gaming-16GB",
+      "units_sold": 144198
+    }
+  },
+  "marketing": {
+    "spend_by_channel": {
+      "Unknown": 177179.10,
+      "organic": 913533.01,
+      "paid_search": 863088.21,
+      "social": 918043.21
+    }
+  },
+  "conversion_funnel": {
+    "users_by_event": {
+      "first_visit": 7796,
+      "add_to_cart": 7634,
+      "select_item": 7582,
+      "begin_checkout": 7208,
+      "add_payment_info": 6250,
+      "purchase": 6240
+    },
+    "conversion_rates_between_events": {
+      "first_visit_to_add_to_cart": 97.92,
+      "add_to_cart_to_select_item": 99.32,
+      "select_item_to_begin_checkout": 95.07,
+      "begin_checkout_to_add_payment_info": 86.71,
+      "add_payment_info_to_purchase": 99.84,
+      "first_visit_to_purchase": 80.04
+    },
+    "main_observation": "La mayor caída porcentual entre eventos consecutivos ocurre entre begin_checkout y add_payment_info."
+  },
+  "retention": {
+    "period": "Weekly",
+    "cohorts": {
+      "January 2025": [42.84, 41.06, 40.32],
+      "February 2025": [42.31, 42.17, 43.98],
+      "March 2025": [41.38, 43.09, 42.18],
+      "April 2025": [42.34, 43.40, 41.28],
+      "May 2025": [41.20, 40.07, 41.85]
+    },
+    "interpretation": "La retención semanal observada se mantiene aproximadamente entre el 40% y el 44% durante las semanas analizadas."
+  },
+  "ab_test": {
+    "control": {
+      "users": 4965,
+      "purchases": 779,
+      "conversion_rate": 15.6898
+    },
+    "treatment": {
+      "users": 5035,
+      "purchases": 820,
+      "conversion_rate": 16.2860
+    },
+    "z_statistic": 0.8133,
+    "p_value": 0.4161,
+    "significance_level": 0.05,
+    "statistically_significant": false,
+    "conclusion": "No existe evidencia estadística suficiente para afirmar que la nueva interfaz mejoró la conversión."
+  }
+}
