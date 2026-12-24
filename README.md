@@ -4,6 +4,8 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nicsebm-bit/rappiplus-analisis-de-datos/blob/main/RappiPlus_Analisis.ipynb)
 ## Descripción del proyecto
 
 Este proyecto corresponde a mi trabajo final del bootcamp de **Data Analyst en TripleTen**. Su propósito fue integrar diferentes herramientas y técnicas de análisis de datos para estudiar el desempeño de un servicio de suscripción y generar información útil para la toma de decisiones de negocio.
